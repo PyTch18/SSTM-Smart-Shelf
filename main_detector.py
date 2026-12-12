@@ -103,7 +103,7 @@ def display_frame(frame, frame_index):
     """Displays the given frame using OpenCV. Press 'q' to stop early."""
     window_name = f"Processing Frame {frame_index}"
     cv2.imshow(window_name, frame)
-    print(f"[INFO] Displaying frame {frame_index} — press 'q' to stop early.")
+    print(f"[INFO] Displaying frame {frame_index} - press 'q' to stop early.")
 
     key = cv2.waitKey(500) & 0xFF  # Show for 500ms or until key press
     cv2.destroyWindow(window_name)
